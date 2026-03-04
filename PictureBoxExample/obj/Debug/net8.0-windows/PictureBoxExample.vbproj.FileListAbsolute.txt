@@ -1,0 +1,17 @@
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\bin\Debug\net8.0-windows\PictureBoxExample.exe
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\bin\Debug\net8.0-windows\PictureBoxExample.deps.json
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\bin\Debug\net8.0-windows\PictureBoxExample.runtimeconfig.json
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\bin\Debug\net8.0-windows\PictureBoxExample.dll
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\bin\Debug\net8.0-windows\PictureBoxExample.pdb
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.Form1.resources
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.Resources.resources
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.vbproj.GenerateResource.cache
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.AssemblyInfoInputs.cache
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.AssemblyInfo.vb
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.vbproj.CoreCompileInputs.cache
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.dll
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\refint\PictureBoxExample.dll
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.pdb
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\PictureBoxExample.genruntimeconfig.cache
+C:\Users\rodriguezi13\source\repos\PictureBoxExample\PictureBoxExample\obj\Debug\net8.0-windows\ref\PictureBoxExample.dll
